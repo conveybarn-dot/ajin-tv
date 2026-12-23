@@ -3,6 +3,8 @@
 ## ⬇️ 下载安装包（点这里）
 **[👉 点我下载阿锦电视台 APK](https://github.com/conveybarn-dot/ajin-tv/releases/latest)**
 
+![阿锦电视台首页](screenshot.webp)
+
 下载后把 APK 拷到 U 盘，插电视上安装即可。不会装看下面「安装」三步。
 
 
